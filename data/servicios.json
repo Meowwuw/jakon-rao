@@ -1,0 +1,96 @@
+{
+  "servicios": [
+    {
+      "id": 1,
+      "nombre": "Ceremonias de Ayahuasca",
+      "descripcion": "Ceremonias tradicionales guiadas por maestros Shipibo-Konibo con ikaros sagrados",
+      "frecuencia": "3 veces por semana",
+      "horario": "9:00 PM",
+      "icono": "ceremony",
+      "imagen": "/images/servicios/ceremonia.jpg"
+    },
+    {
+      "id": 2,
+      "nombre": "Dietas Tradicionales",
+      "descripcion": "Diferentes niveles de dieta según necesidad: pre-dieta, moderna, estricta y sagrada",
+      "tipos": [
+        {
+          "tipo": "Pre-dieta",
+          "descripcion": "Preparación inicial del cuerpo"
+        },
+        {
+          "tipo": "Dieta moderna",
+          "descripcion": "Adaptada a necesidades actuales"
+        },
+        {
+          "tipo": "Dieta estricta",
+          "descripcion": "Mayor compromiso y restricciones"
+        },
+        {
+          "tipo": "Dieta sagrada",
+          "descripcion": "Proceso profundo de sanación"
+        }
+      ],
+      "duracion": "6 a 15 días según tratamiento",
+      "icono": "diet",
+      "imagen": "/images/servicios/dieta.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Baños de Florecimiento",
+      "descripcion": "Baños con plantas aromáticas para limpieza energética y física",
+      "incluido": "3 baños por tratamiento",
+      "horario": "3:00 PM",
+      "icono": "bath",
+      "imagen": "/images/servicios/bano.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Vapor Medicinal",
+      "descripcion": "Sesiones de vapor para limpieza profunda del cuerpo",
+      "frecuencia": "1 vez por semana",
+      "icono": "steam",
+      "imagen": "/images/servicios/vapor.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Curación con Ikaros",
+      "descripcion": "Iluminación de mente y cuerpo con cantos sagrados de los maestros",
+      "frecuencia": "Durante ceremonias y post-ceremonia",
+      "icono": "healing",
+      "imagen": "/images/servicios/ikaros.jpg"
+    },
+    {
+      "id": 6,
+      "nombre": "Alojamiento Ecológico",
+      "descripcion": "Tambo personal en ambiente natural, fresco y libre",
+      "caracteristicas": [
+        "Tambo individual",
+        "Ambiente natural",
+        "Agua potable",
+        "Baño privado",
+        "Rodeado de plantas medicinales"
+      ],
+      "icono": "accommodation",
+      "imagen": "/images/servicios/alojamiento.jpg"
+    },
+    {
+      "id": 7,
+      "nombre": "Alimentación Especial",
+      "descripcion": "Comida preparada según dieta y enfermedad a tratar",
+      "horarios": [
+        "8:00 AM - Desayuno",
+        "12:00 PM - Almuerzo"
+      ],
+      "icono": "food",
+      "imagen": "/images/servicios/comida.jpg"
+    },
+    {
+      "id": 8,
+      "nombre": "Fogata Sagrada",
+      "descripcion": "Espacio de reunión y conexión comunitaria",
+      "icono": "fire",
+      "imagen": "/images/servicios/fogata.jpg"
+    }
+  ]
+}

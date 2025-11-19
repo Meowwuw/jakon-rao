@@ -1,26 +1,204 @@
+/* app/globals.css */
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: #F5FDF8;
   --foreground: #171717;
+
+  /* Colores principales */
+  --color-primario: #1F451C;
+  --color-primario-light: #487D32;
+  --color-primario-medium: #36835B;
+  --color-primario-dark: #1D8D93;
+
+  /* Colores complementarios */
+  --color-tierra: #55363C;
+  --color-dorado: #FACC15;
+  --color-verdeVivo: #19AC4F;
+  --color-naranja: #F96700;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+
+  /* Colores principales */
+  --color-primario: #1F451C;
+  --color-primario-light: #487D32;
+  --color-primario-medium: #36835B;
+  --color-primario-dark: #1D8D93;
+
+  /* Colores complementarios */
+  --color-tierra: #55363C;
+  --color-dorado: #FACC15;
+  --color-dorado-claro: #F5C176;
+  --color-verdeVivo: #19AC4F;
+  --color-naranja: #FE9A00;
+  --color-naranja-claro: #F5C176;
+
+  /* Fuente */
+  --font-sans: var(--font-lato);
 }
 
-@media (prefers-color-scheme: dark) {
+@layer utilities {
+  .bg-gradient-principal {
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+  }
+
+  .text-gradient-principal {
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .border-gradient-bottom {
+    border-image: linear-gradient(90deg, #487D32 0%, #36835B 50%, #1D8D93 100%) 1;
+  }
+
+  .text-gradient-principal {
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .testimonials-swiper-mobile {
+    padding-bottom: 40px !important;
+  }
+
+  .maestros-swiper {
+    padding-bottom: 60px !important;
+  }
+
+}
+
+@layer components {
+  .btn-gradient-principal {
+    @apply relative inline-block font-bold py-3 px-8 rounded-lg shadow-lg transition-all duration-300;
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+    color: white;
+    overflow: hidden;
+  }
+
+  .btn-gradient-principal::after {
+    content: '';
+    @apply absolute inset-0;
+    background: white;
+    opacity: 0;
+    transition: opacity 0.3s;
+    border-radius: 0.5rem;
+  }
+
+  .btn-gradient-principal:hover::after {
+    opacity: 1;
+  }
+
+  .btn-gradient-principal:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 2px #487D32, 0 10px 25px rgba(31, 69, 28, 0.4);
+  }
+
+  .btn-gradient-principal span {
+    @apply relative z-10 transition-all duration-300;
+  }
+
+  .btn-gradient-principal:hover span {
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-gradient-principal svg {
+    @apply relative z-10 transition-all duration-300;
+    fill: currentColor;
+  }
+
+  .btn-gradient-principal:hover svg {
+    fill: url(#calendar-gradient);
+  }
+
+  .btn-gradient-naranja {
+    @apply relative inline-block font-bold py-3 px-8 rounded-lg shadow-lg transition-all duration-300;
+    background: linear-gradient(135deg, #FE9A00 0%, #F5C176 50%, #FACC15 100%);
+    color: white;
+    overflow: hidden;
+  }
+
+  .btn-gradient-naranja::after {
+    content: '';
+    @apply absolute inset-0;
+    background: white;
+    opacity: 0;
+    transition: opacity 0.3s;
+    border-radius: 0.5rem;
+  }
+
+  .btn-gradient-naranja:hover::after {
+    opacity: 1;
+  }
+
+  .btn-gradient-naranja:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 0 2px #FE9A00, 0 10px 25px rgba(254, 154, 0, 0.4);
+  }
+
+  .btn-gradient-naranja span {
+    @apply relative z-10 transition-all duration-300;
+  }
+
+  .btn-gradient-naranja:hover span {
+    background: linear-gradient(135deg, #FE9A00 0%, #F5C176 50%, #FACC15 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-close-icon {
+    @apply relative p-2 rounded-lg transition-all duration-300 cursor-pointer;
+    @apply border-2 bg-transparent overflow-hidden;
+    border-color: #1F451C;
+  }
+
+  .btn-close-icon::before {
+    content: '';
+    @apply absolute inset-0 transition-transform duration-300;
+    background: linear-gradient(180deg, #487D32 0%, #36835B 50%, #1D8D93 100%);
+    transform: scale(0);
+    border-radius: 0.5rem;
+  }
+
+  .btn-close-icon:hover::before {
+    transform: scale(1);
+  }
+
+  .btn-close-icon:hover {
+    border-color: transparent;
+    box-shadow: 0 4px 12px rgba(31, 69, 28, 0.3);
+  }
+
+  .btn-close-icon svg {
+    @apply relative z-10 transition-all duration-300;
+    stroke: #1F451C;
+  }
+
+  .btn-close-icon:hover svg {
+    stroke: white;
+    transform: rotate(90deg);
+  }
+
+}
+
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
+} */
+
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }

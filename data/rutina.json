@@ -1,0 +1,94 @@
+{
+  "rutinaDiaria": {
+    "titulo": "Rutina Diaria en Jakon Rao",
+    "descripcion": "Horario estructurado para proceso de sanación integral",
+    "actividades": [
+      {
+        "hora": "08:00",
+        "horaFormato": "8:00 AM",
+        "actividad": "Desayuno",
+        "descripcion": "Alimentación según dieta personalizada",
+        "icono": "breakfast"
+      },
+      {
+        "hora": "09:00",
+        "horaFormato": "9:00 AM",
+        "actividad": "Bienvenida y Reconocimiento",
+        "descripcion": "Inicio del día con actividades comunitarias",
+        "detalles": [
+          "Reconocimiento del albergue Jakon Rao",
+          "Presentación de los maestros y maestras",
+          "Reconocimiento de las plantas medicinales",
+          "Consultas individuales de cada paciente"
+        ],
+        "icono": "welcome"
+      },
+      {
+        "hora": "12:00",
+        "horaFormato": "12:00 PM",
+        "actividad": "Almuerzo",
+        "descripcion": "Comida principal del día según dieta",
+        "icono": "lunch"
+      },
+      {
+        "hora": "15:00",
+        "horaFormato": "3:00 PM",
+        "actividad": "Baño con Plantas y Dieta",
+        "descripcion": "Baño de florecimiento con plantas aromáticas",
+        "icono": "bath"
+      },
+      {
+        "hora": "21:00",
+        "horaFormato": "9:00 PM",
+        "actividad": "Ceremonia con los Maestros",
+        "descripcion": "Ceremonia sagrada de Ayahuasca guiada por maestros Shipibo-Konibo",
+        "frecuencia": "3 veces por semana",
+        "icono": "ceremony"
+      },
+      {
+        "hora": "DíaSiguiente",
+        "horaFormato": "Día siguiente",
+        "actividad": "Curación Post-Ceremonia",
+        "descripcion": "Proceso de limpieza y alivio del cuerpo, mente y espíritu con ikaros",
+        "icono": "healing"
+      }
+    ],
+    "procesoSanacion": {
+      "descripcion": "Después de limpiar y aliviar el cuerpo, mente y espíritu con ikaros, iniciamos la dieta desde la mañana hasta las 12 PM",
+      "duracion": "6 a 15 días según tratamiento de cada paciente",
+      "ceremonias": "3 veces por semana",
+      "vapor": "1 vez por semana",
+      "curacion": "Iluminación de mente y cuerpo con ikaros de cada maestro"
+    }
+  },
+  "procesoInicial": {
+    "titulo": "Cómo Empezar el Tratamiento",
+    "pasos": [
+      {
+        "orden": 1,
+        "nombre": "Baño de Florecimiento",
+        "descripcion": "Limpieza inicial con plantas aromáticas"
+      },
+      {
+        "orden": 2,
+        "nombre": "Ceremonia de Ayahuasca",
+        "descripcion": "Primera ceremonia de introducción"
+      },
+      {
+        "orden": 3,
+        "nombre": "Dieta Personalizada",
+        "descripcion": "Inicio de dieta según consulta"
+      },
+      {
+        "orden": 4,
+        "nombre": "Vapor",
+        "descripcion": "Sesión de vapor medicinal"
+      },
+      {
+        "orden": 5,
+        "nombre": "Curación con Plantas Madre Tierra",
+        "descripcion": "Proceso continuo de sanación"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "instalaciones": [
+    {
+      "id": 1,
+      "title": "Vivienda Ecológica",
+      "description": "Construcciones en armonía con la selva, utilizando materiales naturales y sostenibles",
+      "image": "/images/instalaciones/instalacion1.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Tambos Personales",
+      "description": "Espacios privados tradicionales para descanso y reflexión durante tu proceso",
+      "image": "/images/instalaciones/instalacion2.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Espacios Ceremoniales",
+      "description": "Malocas tradicionales preparadas especialmente para las ceremonias sagradas",
+      "image": "/images/instalaciones/ceremonias.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Áreas de Vapor",
+      "description": "Baños de vapor con plantas medicinales para purificación y relajación",
+      "image": "/images/instalaciones/instalacion3.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Baños Medicinales",
+      "description": "Espacios dedicados a los baños de florecimiento con plantas aromáticas",
+      "image": "/images/instalaciones/flores.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Jardín de Plantas Maestras",
+      "description": "Más de 50 especies de plantas medicinales cultivadas con amor y respeto",
+      "image": "/images/instalaciones/plantas1.jpg"
+    }
+  ]
+}

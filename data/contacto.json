@@ -1,0 +1,89 @@
+{
+  "informacion": {
+    "nombreCentro": "Jakon Rao - Centro de Sanación Ancestral",
+    "descripcion": "Centro de medicina tradicional Shipibo-Konibo",
+    "ubicacion": {
+      "pais": "Perú",
+      "region": "Ucayali",
+      "ciudad": "Pucallpa",
+      "direccion": "Comunidad Shipibo, Selva Amazónica",
+      "coordenadas": {
+        "latitud": -8.3791,
+        "longitud": -74.5539
+      }
+    },
+    "horarioAtencion": {
+      "dias": "Lunes a Domingo",
+      "horario": "24 horas (estadía completa)",
+      "consultasOnline": "9:00 AM - 6:00 PM"
+    }
+  },
+  "redesSociales": [
+    {
+      "nombre": "Instagram",
+      "url": "",
+      "icono": "instagram",
+      "activo": true
+    },
+    {
+      "nombre": "Facebook",
+      "url": "",
+      "icono": "facebook",
+      "activo": true
+    },
+    {
+      "nombre": "YouTube",
+      "url": "",
+      "icono": "youtube",
+      "activo": true
+    },
+    {
+      "nombre": "TikTok",
+      "url": "",
+      "icono": "tiktok",
+      "activo": true
+    }
+  ],
+  "contactoDirecto": {
+    "whatsapp": "",
+    "email": "",
+    "telefono": ""
+  },
+  "preguntasFrecuentes": [
+    {
+      "id": 1,
+      "pregunta": "¿Cuánto dura el tratamiento?",
+      "respuesta": "Depende de la enfermedad y la consulta personalizada. Los tratamientos van desde 1 semana hasta 3 meses. Cada caso es evaluado individualmente por nuestros maestros."
+    },
+    {
+      "id": 2,
+      "pregunta": "¿Cuántas ceremonias se realizan?",
+      "respuesta": "Se realizan 3 ceremonias de Ayahuasca por semana, guiadas por nuestros maestros tradicionales Shipibo-Konibo."
+    },
+    {
+      "id": 3,
+      "pregunta": "¿Qué incluye el precio del tratamiento?",
+      "respuesta": "El precio de $100 USD por día incluye: 2 ceremonias de Ayahuasca, 3 baños de florecimiento, alojamiento en tambo personal, alimentación con dieta personalizada, y seguimiento durante el tratamiento."
+    },
+    {
+      "id": 4,
+      "pregunta": "¿Hay seguimiento después del tratamiento?",
+      "respuesta": "Sí, ofrecemos seguimiento post-tratamiento. Estamos disponibles para consultas después de finalizar el proceso de sanación."
+    },
+    {
+      "id": 5,
+      "pregunta": "¿Necesito experiencia previa con Ayahuasca?",
+      "respuesta": "No es necesario tener experiencia previa. Nuestros maestros guían a cada persona según su nivel y necesidades individuales."
+    },
+    {
+      "id": 6,
+      "pregunta": "¿Qué debo llevar?",
+      "respuesta": "Ropa cómoda de algodón (preferiblemente blanca), artículos de higiene personal, linterna, repelente natural, y disposición para el proceso de sanación."
+    },
+    {
+      "id": 7,
+      "pregunta": "¿Cuál es la mejor época para visitar?",
+      "respuesta": "Estamos abiertos todo el año. Cada temporada en la selva amazónica tiene su propia magia y enseñanzas."
+    }
+  ]
+}

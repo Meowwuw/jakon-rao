@@ -1,0 +1,29 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "¿Qué preparación previa necesito para las ceremonias?",
+      "answer": "Se recomienda seguir una dieta ligera 3 días antes, evitando carnes rojas, alcohol, picantes y alimentos procesados. También es importante venir con una intención clara y mente abierta. Nuestros maestros te guiarán en todo el proceso de preparación."
+    },
+    {
+      "id": 2,
+      "question": "¿Qué puedo esperar durante la ceremonia de Ayahuasca?",
+      "answer": "Cada experiencia es única y personal. Puedes experimentar visiones, insights profundos, purgas físicas y emocionales, y una conexión profunda contigo mismo. Nuestros maestros curanderos estarán contigo durante todo el proceso para guiarte y protegerte."
+    },
+    {
+      "id": 3,
+      "question": "¿Es seguro el tratamiento con Ayahuasca?",
+      "answer": "Sí, cuando se realiza en un entorno controlado con maestros experimentados como en Jakon Rao. Realizamos una evaluación médica previa y seguimos protocolos de seguridad estrictos. Sin embargo, existen algunas contraindicaciones médicas que evaluaremos contigo."
+    },
+    {
+      "id": 4,
+      "question": "¿Qué tipo de acompañamiento recibiré?",
+      "answer": "Contarás con maestros curanderos experimentados durante las ceremonias, acompañamiento emocional antes y después, espacios de integración grupal, y seguimiento personalizado. Estamos comprometidos con tu proceso de sanación integral."
+    },
+    {
+      "id": 5,
+      "question": "¿Cuánto tiempo dura cada tratamiento?",
+      "answer": "Los tratamientos varían según tus necesidades. Ofrecemos desde retiros de 7 días hasta tratamientos intensivos de 1 mes. La duración se determina en consulta con nuestros maestros según tu condición y objetivos de sanación."
+    }
+  ]
+}

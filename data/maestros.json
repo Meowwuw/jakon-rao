@@ -1,0 +1,49 @@
+{
+  "maestros": [
+    {
+      "id": 1,
+      "nombre": "Clemencia Perez Sinacay",
+      "nombreTradicional": "Yaka",
+      "tipo": "Maestra",
+      "especialidad": "Ceremonia de Ayahuasca",
+      "descripcion": "Maestra tradicional del pueblo Shipibo-Konibo",
+      "imagen": "/images/maestros/clemencia.jpg"
+    },
+    {
+      "id": 2,
+      "nombre": "Nestor Odicio Zevallos",
+      "nombreTradicional": "Inin Bea",
+      "tipo": "Maestro",
+      "especialidad": "Ikaros y sanación",
+      "descripcion": "Maestro con amplia experiencia en medicina ancestral",
+      "imagen": "/images/maestros/nestor.jpg"
+    },
+    {
+      "id": 3,
+      "nombre": "Teresa Barbaran Perez",
+      "nombreTradicional": "Reshin Rama",
+      "tipo": "Maestra",
+      "especialidad": "Baños de florecimiento",
+      "descripcion": "Maestra especializada en plantas medicinales",
+      "imagen": "/images/maestros/clemencia.jpg"
+    },
+    {
+      "id": 4,
+      "nombre": "Dianiria Barbaran Perez",
+      "nombreTradicional": "Reshin Wano",
+      "tipo": "Maestra",
+      "especialidad": "Dietas tradicionales",
+      "descripcion": "Maestra guía en procesos de dieta sagrada",
+      "imagen": "/images/maestros/clemencia.jpg"
+    },
+    {
+      "id": 5,
+      "nombre": "Eleazar Davila Inuma Mahuas",
+      "nombreTradicional": "Inin Metsa",
+      "tipo": "Maestro",
+      "especialidad": "Ceremonias y curación",
+      "descripcion": "Maestro curandero con conocimiento profundo de la tradición",
+      "imagen": "/images/maestros/nestor.jpg"
+    }
+  ]
+}

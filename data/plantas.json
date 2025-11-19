@@ -1,0 +1,81 @@
+{
+  "plantas": [
+    {
+      "id": 1,
+      "nombre": "Madre Ayahuasca",
+      "nombreCientifico": "Banisteriopsis caapi",
+      "descripcion": "Planta maestra principal, utilizada en ceremonias sagradas para sanación profunda del cuerpo, mente y espíritu",
+      "propiedades": [
+        "Limpieza espiritual",
+        "Visiones sagradas",
+        "Conexión ancestral",
+        "Sanación emocional"
+      ],
+      "imagen": "/images/plantas/ayahuasca.jpg",
+      "esMaestra": true
+    },
+    {
+      "id": 2,
+      "nombre": "Chacruna",
+      "nombreCientifico": "Psychotria viridis",
+      "descripcion": "Planta compañera de la Ayahuasca, esencial en la preparación de la medicina",
+      "propiedades": [
+        "Amplifica visiones",
+        "Claridad mental",
+        "Conexión espiritual"
+      ],
+      "imagen": "/images/plantas/chacruna.jpg",
+      "esMaestra": true
+    },
+    {
+      "id": 3,
+      "nombre": "Ajos Quiro",
+      "descripcion": "Planta medicina utilizada para fortalecimiento y protección",
+      "propiedades": [
+        "Fortalecimiento del cuerpo",
+        "Protección energética",
+        "Sanación física"
+      ],
+      "imagen": "/images/plantas/ajos-quiro.jpg",
+      "esMaestra": true
+    },
+    {
+      "id": 4,
+      "nombre": "Pión Colorado",
+      "descripcion": "Árbol maestro de gran poder curativo",
+      "propiedades": [
+        "Sanación profunda",
+        "Fortaleza espiritual",
+        "Limpieza energética"
+      ],
+      "imagen": "/images/plantas/pion-colorado.jpg",
+      "esMaestra": true
+    },
+    {
+      "id": 5,
+      "nombre": "Renaco",
+      "nombreCientifico": "Ficus spp.",
+      "descripcion": "Árbol sagrado con propiedades curativas poderosas",
+      "propiedades": [
+        "Enraizamiento",
+        "Fortaleza",
+        "Protección",
+        "Sanación física"
+      ],
+      "imagen": "/images/plantas/renaco.jpg",
+      "esMaestra": true
+    },
+    {
+      "id": 6,
+      "nombre": "Ayahuma",
+      "descripcion": "Planta maestra conocida por su poder en sanación profunda",
+      "propiedades": [
+        "Sanación de enfermedades graves",
+        "Limpieza profunda",
+        "Fortalecimiento espiritual"
+      ],
+      "imagen": "/images/plantas/ayahuma.webp",
+      "esMaestra": true
+    }
+  ]
+}

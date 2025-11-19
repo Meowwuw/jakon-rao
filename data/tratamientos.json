@@ -1,0 +1,136 @@
+{
+  "tratamientos": [
+    {
+      "id": 1,
+      "enfermedad": "Diabetes",
+      "duracion": "15 días",
+      "duracionDias": 15,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Tratamiento integral con medicina ancestral para equilibrar los niveles de azúcar en sangre",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta personalizada",
+        "Alojamiento",
+        "Alimentación especial"
+      ],
+      "plantas": ["Ayahuasca", "Chacuruna", "Pión Colorado"],
+      "imagen": "/images/tratamientos/diabetes.jpg"
+    },
+    {
+      "id": 2,
+      "enfermedad": "Cálculo de vesícula",
+      "duracion": "1 mes",
+      "duracionDias": 30,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Proceso de limpieza y sanación profunda del sistema digestivo",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta estricta",
+        "Alojamiento",
+        "Alimentación especial"
+      ],
+      "plantas": ["Ayahuasca", "Renaco", "Ajos Quiro"],
+      "imagen": "/images/tratamientos/vesicula.jpg"
+    },
+    {
+      "id": 3,
+      "enfermedad": "Cáncer",
+      "duracion": "15 días a 1 mes",
+      "duracionDias": 30,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Sanación integral para fortalecer el cuerpo, mente y espíritu",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta sagrada",
+        "Alojamiento",
+        "Alimentación especial",
+        "Seguimiento personalizado"
+      ],
+      "plantas": ["Ayahuasca", "Ayahuma", "Pión Colorado", "Renaco"],
+      "imagen": "/images/tratamientos/cancer.jpg",
+      "nota": "Duración según consulta personalizada, puede extenderse hasta 3 meses"
+    },
+    {
+      "id": 4,
+      "enfermedad": "VIH",
+      "duracion": "1 mes",
+      "duracionDias": 30,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Fortalecimiento del sistema inmunológico con medicina ancestral",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta estricta",
+        "Alojamiento",
+        "Alimentación especial"
+      ],
+      "plantas": ["Ayahuasca", "Chacuruna", "Ajos Quiro"],
+      "imagen": "/images/tratamientos/vih.jpg"
+    },
+    {
+      "id": 5,
+      "enfermedad": "Cólicos",
+      "duracion": "1 semana",
+      "duracionDias": 7,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Alivio y sanación del sistema digestivo",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta moderna",
+        "Alojamiento",
+        "Alimentación especial"
+      ],
+      "plantas": ["Ayahuasca", "Pión Colorado"],
+      "imagen": "/images/tratamientos/colicos.jpg"
+    },
+    {
+      "id": 6,
+      "enfermedad": "TBC",
+      "duracion": "1 mes",
+      "duracionDias": 30,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Fortalecimiento pulmonar y sistema respiratorio",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta estricta",
+        "Alojamiento",
+        "Alimentación especial",
+        "Vapor semanal"
+      ],
+      "plantas": ["Ayahuasca", "Renaco", "Ayahuma"],
+      "imagen": "/images/tratamientos/tbc.jpg"
+    },
+    {
+      "id": 7,
+      "enfermedad": "Próstata",
+      "duracion": "1 mes",
+      "duracionDias": 30,
+      "precioPorDia": 100,
+      "moneda": "USD",
+      "descripcion": "Sanación del sistema reproductivo masculino",
+      "incluye": [
+        "2 ceremonias de ayahuasca",
+        "3 baños de florecimiento",
+        "Dieta personalizada",
+        "Alojamiento",
+        "Alimentación especial"
+      ],
+      "plantas": ["Ayahuasca", "Ajos Quiro", "Pión Colorado"],
+      "imagen": "/images/tratamientos/prostata.jpg"
+    }
+  ],
+  "notaGeneral": "Para enfermedades fuertes, la sanación puede extenderse hasta 3 meses según consulta personalizada. Todos los tratamientos incluyen seguimiento post-tratamiento.",
+  "ceremoniasFrecuencia": "3 veces por semana",
+  "vaporFrecuencia": "1 vez por semana"
+}

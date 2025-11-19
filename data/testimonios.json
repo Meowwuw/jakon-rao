@@ -1,0 +1,37 @@
+{
+  "testimonios": [
+    {
+      "id": 1,
+      "nombre": "María Elena",
+      "tratamiento": "Tratamiento para Diabetes",
+      "calificacion": 5,
+      "testimonio": "Mi experiencia en Jakon Rao transformó completamente mi vida. Los maestros curanderos me guiaron con tanto amor y sabiduría ancestral durante mi proceso de sanación. Después de 15 días de tratamiento, mis niveles de azúcar se normalizaron y encontré una paz interior que nunca había experimentado.",
+      "imagen": "/images/perfil1.jpg",
+      "fecha": "2024-11-10",
+      "pais": "España",
+      "colorBorde": "verde"
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos Mendoza",
+      "tratamiento": "Sanación Espiritual",
+      "calificacion": 5,
+      "testimonio": "La conexión con la naturaleza y las plantas sagradas me ayudó a encontrar paz interior. Los baños de florecimiento y las ceremonias de ayahuasca me liberaron de años de carga emocional. Los maestros son verdaderos sanadores con un don especial.",
+      "imagen": "/images/perfil2.jpg",
+      "fecha": "2024-10-22",
+      "pais": "México",
+      "colorBorde": "cyan"
+    },
+    {
+      "id": 3,
+      "nombre": "Ana Lucía",
+      "tratamiento": "Tratamiento Holístico",
+      "calificacion": 5,
+      "testimonio": "Llegué a Jakon Rao buscando sanación para problemas digestivos crónicos. El amor, la dedicación y la sabiduría ancestral de los maestros superó todas mis expectativas. No solo sanó mi cuerpo, sino también mi mente y espíritu. Eternamente agradecida.",
+      "imagen": "/images/perfil3.jpg",
+      "fecha": "2024-12-05",
+      "pais": "Argentina",
+      "colorBorde": "naranja"
+    }
+  ]
+}

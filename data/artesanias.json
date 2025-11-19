@@ -1,0 +1,56 @@
+{
+  "categorias": [
+    {
+      "id": 1,
+      "nombre": "Textilería",
+      "descripcion": "Telas con diseños tradicionales Shipibo-Konibo y geometría sagrada",
+      "items": [
+        "Diseños tradicionales Shipibo-Konibo",
+        "Telas con geometría sagrada",
+        "Mantas ceremoniales",
+        "Cojines decorativos"
+      ],
+      "imagen": "/images/artesanias/textileria.jpg",
+      "color": "naranja"
+    },
+    {
+      "id": 2,
+      "nombre": "Bisutería",
+      "descripcion": "Collares y pulseras artesanales con semillas y materiales naturales",
+      "items": [
+        "Collares artesanales",
+        "Pulseras naturales",
+        "Semillas amazónicas",
+        "Materiales sostenibles"
+      ],
+      "imagen": "/images/artesanias/bisuteria.jpg",
+      "color": "dorado"
+    },
+    {
+      "id": 3,
+      "nombre": "Cerámica",
+      "descripcion": "Vasijas tradicionales y objetos ceremoniales hechos a mano",
+      "items": [
+        "Vasijas tradicionales",
+        "Objetos ceremoniales",
+        "Decoración ancestral",
+        "Arte funcional"
+      ],
+      "imagen": "/images/artesanias/ceramica.jpg",
+      "color": "doradoClaro"
+    },
+    {
+      "id": 4,
+      "nombre": "Tallados en Madera",
+      "descripcion": "Esculturas tradicionales e instrumentos ceremoniales de arte ancestral",
+      "items": [
+        "Esculturas tradicionales",
+        "Instrumentos ceremoniales",
+        "Arte ancestral",
+        "Tallas decorativas"
+      ],
+      "imagen": "/images/artesanias/tallados.jpg",
+      "color": "naranja"
+    }
+  ]
+}
