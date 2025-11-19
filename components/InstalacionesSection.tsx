@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Navigation, Pagination, Autoplay } from "swiper/modules";
 import instalacionesData from "@/data/instalaciones.json";
+import { getWhatsAppLink, WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 
 import "swiper/css";
 import "swiper/css/navigation";
@@ -77,7 +78,6 @@ const InstalacionesSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-3xl mx-auto mb-12 md:mb-16"
         >
-
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-tierra mb-6 leading-tight">
             Un Espacio Sagrado en la Selva
           </h2>
@@ -174,7 +174,9 @@ const InstalacionesSection = () => {
               </div>
             </div>
             <a
-              href="/reserva"
+              href={getWhatsAppLink(WHATSAPP_MESSAGES.reserva)}
+              target="_blank"
+              rel="noopener noreferrer"
               className="btn-gradient-principal whitespace-nowrap"
             >
               <span>Reserva tu Lugar</span>
