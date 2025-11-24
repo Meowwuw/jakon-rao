@@ -1,11 +1,21 @@
 "use client";
 import { motion } from "framer-motion";
+import { useState } from "react";
 import ShibiboPattern from "./ShibiboPattern";
+import GaleriaModal from "./GaleriaModal";
 import artesaniasData from "@/data/artesanias.json";
 import { getWhatsAppLink, WHATSAPP_MESSAGES } from "@/lib/whatsapp";
 
+
 const ArtesaniasSection = () => {
   const { categorias } = artesaniasData;
+  const [modalOpen, setModalOpen] = useState(false);
+  const [selectedCategoria, setSelectedCategoria] = useState<any>(null);
+
+  const openGaleria = (categoria: any) => {
+    setSelectedCategoria(categoria);
+    setModalOpen(true);
+  };
 
   const getColorClasses = (color: string) => {
     switch (color) {
@@ -16,6 +26,8 @@ const ArtesaniasSection = () => {
           hoverBorder: "hover:border-naranja",
           tag: "bg-naranja/10 text-naranja border-naranja/20",
           icon: "text-naranja",
+          button:
+            "bg-gradient-to-r from-naranja to-dorado hover:from-naranja/90 hover:to-dorado/90",
         };
       case "dorado":
         return {
@@ -24,6 +36,8 @@ const ArtesaniasSection = () => {
           hoverBorder: "hover:border-dorado",
           tag: "bg-dorado/10 text-dorado border-dorado/20",
           icon: "text-dorado",
+          button:
+            "bg-gradient-to-r from-dorado to-dorado-claro hover:from-dorado/90 hover:to-dorado-claro/90",
         };
       case "doradoClaro":
         return {
@@ -32,6 +46,8 @@ const ArtesaniasSection = () => {
           hoverBorder: "hover:border-dorado-claro",
           tag: "bg-dorado-claro/10 text-dorado-claro border-dorado-claro/20",
           icon: "text-dorado-claro",
+          button:
+            "bg-gradient-to-r from-dorado-claro to-naranja hover:from-dorado-claro/90 hover:to-naranja/90",
         };
       default:
         return {
@@ -40,9 +56,12 @@ const ArtesaniasSection = () => {
           hoverBorder: "hover:border-naranja",
           tag: "bg-naranja/10 text-naranja border-naranja/20",
           icon: "text-naranja",
+          button:
+            "bg-gradient-to-r from-naranja to-dorado hover:from-naranja/90 hover:to-dorado/90",
         };
     }
   };
+
   return (
     <section className="w-full py-16 md:py-24 lg:py-32 bg-white relative overflow-hidden">
       <ShibiboPattern
@@ -61,6 +80,25 @@ const ArtesaniasSection = () => {
           viewport={{ once: true }}
           className="text-center max-w-3xl mx-auto mb-12 md:mb-16"
         >
+          <div className="inline-flex items-center gap-2 mb-6 bg-gradient-to-r from-naranja/10 via-dorado/10 to-dorado-claro/10 rounded-full px-6 py-3 shadow-lg border-2 border-naranja/20">
+            <svg
+              className="w-5 h-5 text-naranja"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"
+              />
+            </svg>
+            <span className="text-naranja font-bold text-sm uppercase tracking-wider">
+              Arte Tradicional
+            </span>
+          </div>
+
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-tierra mb-6 leading-tight">
             Artesanías Shipibo-Konibo
           </h2>
@@ -84,15 +122,15 @@ const ArtesaniasSection = () => {
                 transition={{ delay: index * 0.15 }}
                 className={`group bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 border-2 ${colors.border} ${colors.hoverBorder}`}
               >
+                {/* Imagen */}
                 <div className="relative h-80 overflow-hidden">
                   <img
                     src={categoria.imagen}
                     alt={categoria.nombre}
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    className="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-700"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-tierra/50 via-black/30 to-transparent"></div>
+                  <div className="absolute inset-0 bg-gradient-to-t from-tierra/90 via-black/50 to-transparent"></div>
 
-                  {/* Badge de categoría */}
                   <div className="absolute top-6 left-6">
                     <div className="relative">
                       <div
@@ -145,7 +183,8 @@ const ArtesaniasSection = () => {
                     </svg>
                     <div className="flex-1 h-px bg-gradient-to-l from-transparent via-naranja/30 to-transparent"></div>
                   </div>
-                  <div className="space-y-3">
+
+                  <div className="space-y-3 mb-6">
                     <p className="text-sm font-bold text-tierra flex items-center gap-2">
                       <span
                         className={`w-2 h-2 ${colors.badge} rounded-full`}
@@ -176,6 +215,39 @@ const ArtesaniasSection = () => {
                       ))}
                     </div>
                   </div>
+
+                  <button
+                    onClick={() => openGaleria(categoria)}
+                    className={`w-full ${colors.button} text-white font-bold py-3 px-6 rounded-xl shadow-lg transition-all duration-300 flex items-center justify-center gap-2 group hover:shadow-xl`}
+                  >
+                    <svg
+                      className="w-5 h-5 transition-transform group-hover:scale-110"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                      />
+                    </svg>
+                    <span>Ver Galería</span>
+                    <svg
+                      className="w-4 h-4 transition-transform group-hover:translate-x-1"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        strokeWidth={2}
+                        d="M9 5l7 7-7 7"
+                      />
+                    </svg>
+                  </button>
                 </div>
               </motion.div>
             );
@@ -226,6 +298,15 @@ const ArtesaniasSection = () => {
           </div>
         </motion.div>
       </div>
+
+      {/* Modal de Galería */}
+      <GaleriaModal
+        isOpen={modalOpen}
+        onClose={() => setModalOpen(false)}
+        productos={selectedCategoria?.galeria || []}
+        titulo={selectedCategoria?.nombre || ""}
+        color={selectedCategoria?.color || "naranja"}
+      />
     </section>
   );
 };

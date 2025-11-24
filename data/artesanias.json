@@ -11,7 +11,72 @@
         "Cojines decorativos"
       ],
       "imagen": "/images/artesanias/textileria.jpg",
-      "color": "naranja"
+      "color": "naranja",
+      "galeria": [
+        {
+          "imagen": "/images/artesanias/textileria1.jpeg",
+          "titulo": "Manto Kené con Jaguar",
+          "descripcion": "Manto artesanal elaborado por manos maestras de la comunidad Shipibo-Konibo. La pieza presenta un jaguar central, símbolo de fuerza y conexión espiritual, rodeado de delicados patrones Kené que representan la armonía con la naturaleza. Cada trazo es bordado a mano, combinando colores vivos y geometrías sagradas que reflejan la cosmovisión amazónica. Ideal como decoración mural, manta ritual o pieza de colección.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria3.jpeg",
+          "titulo": "Manto Kené de Sabia y Naturaleza",
+          "descripcion": "En el centro, la figura mantiene una postura ceremonial mientras ramas vivas, aves y animales tutelares emergen a su alrededor, simbolizando conexión, protección y conocimiento ancestral. El borde geométrico Kené, tejido con precisión y colores vibrantes, refleja la energía curativa y los patrones sagrados de la tradición Shipibo. Esta pieza única es ideal para colgar en pared, usar en ceremonias o conservar como arte cultural de alto valor",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria4.jpeg",
+          "titulo": "Kené con Sapo y Colibrí",
+          "descripcion": "Hermosa faja artesanal bordada a mano por artistas Shipibo-Konibo. La pieza representa un sapo de la selva —símbolo de transformación y renovación— junto a un colibrí que se alimenta de una flor, evocando equilibrio, vida y energía natural. El diseño está acompañado de patrones Kené tradicionales, elaborados con finos hilos y colores vibrantes que realzan la profundidad espiritual del arte amazónico. Ideal para usar como decoración, altar ceremonial, accesorio textil o pieza de colección.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria5.jpeg",
+          "titulo": "Manto Kené con Flor Sagrada",
+          "descripcion": "Pieza artesanal bordada completamente a mano por maestras y maestros Shipibo-Konibo. En el centro destaca una flor sagrada de cuatro pétalos, símbolo de equilibrio, apertura espiritual y conexión con la naturaleza. Está rodeada de hojas que representan crecimiento y vida, todo enmarcado por intrincados patrones Kené que reflejan mapas energéticos y visiones ancestrales. Los colores vibrantes y el diseño geométrico crean una obra única, ideal para decorar espacios, usar en ceremonias o conservar como arte cultural amazónico de alto valor. Cada puntada representa tradición, identidad y sabiduría de la selva peruana.",
+          "categoria": "Textilería",
+          "disponible": false
+        },
+        {
+          "imagen": "/images/artesanias/textileria6.jpeg",
+          "titulo": "Cojín Decorativo Kené",
+          "descripcion": "Hermosa colección de mantones Shipibo-Konibo, cada uno bordado totalmente a mano con diseños únicos de la tradición Kené. La variedad incluye piezas con patrones geométricos sagrados, símbolos de protección, energía y visión espiritual, así como representaciones naturales como mariposas, plantas y elementos amazónicos. Cada manto refleja horas de trabajo detallado y la profunda conexión cultural del pueblo Shipibo con la selva peruana. Estos textiles son ideales para decorar paredes, usar en espacios ceremoniales, vestir altares o conservar como arte ancestral de gran valor. Cada diseño es único y disponible por unidad.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria7.jpeg",
+          "titulo": "Kené con Serpiente Sagrada",
+          "descripcion": "Textil artesanal bordado a mano por artistas Shipibo-Konibo. La pieza presenta una serpiente sagrada formando un corazón, símbolo de medicina, protección y energía espiritual. A su alrededor crecen ramas vivas que representan conexión con la naturaleza y el flujo de la vida. Los patrones Kené llenan el fondo con geometrías ancestrales que, según la tradición, reflejan caminos energéticos y visiones chamánicas. Los colores vibrantes y el detalle en cada puntada hacen de este manto una obra única, ideal para decorar espacios, usar en ceremonias o conservar como arte cultural amazónico.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria8.jpeg",
+          "titulo": "Manto Kené Circular de Energía Ancestral",
+          "descripcion": "Textil artesanal bordado completamente a mano por artistas Shipibo-Konibo. La pieza presenta un mandala central con geometrías Kené que simbolizan caminos energéticos, protección espiritual y armonía interior. El círculo está rodeado de hojas y patrones vivos que representan crecimiento, naturaleza y conexión con la selva amazónica. Los colores intensos —rojos, turquesas, dorados y negros— resaltan la profundidad del diseño y la precisión de cada puntada, resultado de horas de trabajo detallado. Ideal para decoración mural, espacios ceremoniales, centros meditativos o como pieza de colección que preserva la tradición Shipibo.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria9.jpeg",
+          "titulo": "Cojín Kené Bordado a Mano",
+          "descripcion": "Cojín artesanal elaborado por maestras Shipibo-Konibo utilizando bordado fino de alta precisión. El diseño presenta patrones Kené en tonos vibrantes, formando una geometría continua que simboliza energía, equilibrio y conexión espiritual. En las esquinas destacan corazones y figuras naturales que aportan armonía y un toque cálido a la composición. Cada puntada está hecha completamente a mano, creando una pieza única e irrepetible. Ideal para decorar salas, dormitorios, estudios o espacios ceremoniales. Su textura y colores aportan vida, identidad cultural y un estilo amazónico auténtico a cualquier ambiente.",
+          "categoria": "Textilería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/textileria10.jpeg",
+          "titulo": "Manto Kené Blanco y Negro",
+          "descripcion": "Textil artesanal bordado completamente a mano por artistas Shipibo-Konibo. Esta pieza destaca por su diseño en blanco y negro, compuesto por patrones Kené puros y minimalistas que representan mapas energéticos, caminos de sanación y la visión espiritual de la selva amazónica. Pequeños detalles en colores —verde, azul, rojo y amarillo— aportan equilibrio y vida sin romper la armonía geométrica del diseño. La precisión en cada línea demuestra la maestría del bordado tradicional, convirtiéndolo en una pieza única, ideal para decoración mural, altares, espacios ceremoniales o colecciones de arte cultural.",
+          "categoria": "Textilería",
+          "disponible": true
+        }
+      ]
     },
     {
       "id": 2,
@@ -24,7 +89,37 @@
         "Materiales sostenibles"
       ],
       "imagen": "/images/artesanias/bisuteria.jpg",
-      "color": "dorado"
+      "color": "dorado",
+      "galeria": [
+        {
+          "imagen": "/images/artesanias/bisuteria1.jpeg",
+          "titulo": "Pulseras Amazónicas Artesanales",
+          "descripcion": "Colección de pulseras artesanales elaboradas a mano con materiales naturales de la Amazonía peruana. Cada pieza combina semillas tradicionales —como huayruro, camu camu, shihuahuaco y açaí— junto con cuentas de colores y diseños propios del arte Shipibo-Konibo. Estas pulseras representan protección, buena fortuna y conexión con la naturaleza. Son ligeras, auténticas y perfectas para uso diario, regalos especiales o como detalle cultural. ",
+          "categoria": "Bisutería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/bisuteria2.jpeg",
+          "titulo": "Pulseras Amazónicas de Semillas y Madera",
+          "descripcion": "Colección de pulseras artesanales elaboradas con semillas amazónicas seleccionadas, cuentas de madera, fibras naturales y nudos tradicionales. Cada pieza está hecha completamente a mano por artesanos Shipibo-Konibo, combinando huayruro, açaí, chonta, shihuahuaco y otras semillas de la selva.",
+          "categoria": "Bisutería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/bisuteria3.jpeg",
+          "titulo": "Colección de Bisutería Amazónica",
+          "descripcion": "Amplia colección de bisutería artesanal elaborada por artesanas Shipibo-Konibo, utilizando semillas nativas, cuentas de colores y técnicas tradicionales de trenzado. Cada pieza está hecha completamente a mano, combinando materiales como huayruro, açaí, chonta, shihuahuaco, madera pulida y fibras naturales.",
+          "categoria": "Bisutería",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/bisuteria4.jpeg",
+          "titulo": "Collares Amazónicos de Semillas Naturales",
+          "descripcion": "Colección de collares artesanales elaborados con semillas, madera y fibras naturales de la Amazonía peruana. Cada pieza está trenzada y ensamblada a mano por artesanas Shipibo-Konibo, quienes combinan técnicas tradicionales con materiales nativos como huayruro, açaí, shihuahuaco, chonta, coco y semillas mixtas.",
+          "categoria": "Bisutería",
+          "disponible": true
+        }
+      ]
     },
     {
       "id": 3,
@@ -37,7 +132,87 @@
         "Arte funcional"
       ],
       "imagen": "/images/artesanias/ceramica.jpg",
-      "color": "doradoClaro"
+      "color": "doradoClaro",
+      "galeria": [
+        {
+          "imagen": "/images/artesanias/ceramica1.jpeg",
+          "titulo": "Escultura Cerámica de Sirena Amazónica",
+          "descripcion": "Escultura artesanal elaborada en cerámica y acabada con un efecto metálico envejecido que resalta la belleza y el misticismo de la sirena amazónica. Esta figura representa a un ser femenino mitológico asociado a los ríos y lagunas de la selva, símbolo de encanto, profundidad y espíritu protector del agua.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica2.jpeg",
+          "titulo": "Escultura Cerámica de Sirena Amazónica",
+          "descripcion": "Ideal para decoración de salas, estudios, boutiques, oficinas o espacios temáticos. También es un regalo perfecto para amantes de lo místico, coleccionistas de arte regional y quienes buscan piezas únicas con identidad peruana. Cada escultura es trabajada a mano, lo que la convierte en una pieza irrepetible dentro de la artesanía amazónica.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica3.jpeg",
+          "titulo": "Colección de Esculturas Cerámicas",
+          "descripcion": "Conjunto de esculturas artesanales elaboradas en cerámica con acabado metálico envejecido. Cada figura representa escenas y personajes inspirados en culturas peruanas, desde la Amazonía hasta tradiciones andinas, combinando estética mística, elegancia y simbolismo.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica4.jpeg",
+          "titulo": "Escultura Cerámica de Mujer Amazónica con Vasija",
+          "descripcion": "Escultura artesanal elaborada en cerámica con acabado tipo bronce envejecido. Su postura serena, el rostro estilizado y los detalles finos del cuerpo transmiten armonía, feminidad y conexión con la naturaleza.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica5.jpeg",
+          "titulo": "Escultura Cerámica de Mujer Tribal con Vasija",
+          "descripcion": "Escultura artesanal elaborada en cerámica y pintada a mano, representando a una mujer tribal amazónica en posición de meditación mientras sostiene una vasija ceremonial. La figura destaca por su intenso color rojo, simbolizando fuerza, vitalidad y conexión espiritual.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica7.jpeg",
+          "titulo": "Centro de Mesa Decorativo con Huayruros Gigantes",
+          "descripcion": "Conjunto decorativo inspirado en el tradicional huayruro, semilla amazónica asociada a la buena fortuna, protección y energía positiva. El set incluye tres piezas esféricas de gran tamaño, pintadas en tonos rojo intenso y negro brillante, colocadas sobre una base artesanal con forma ondulada que aporta movimiento y modernidad a la composición.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica8.jpeg",
+          "titulo": "Escultura Cerámica de Madre Amazónica con Bebé",
+          "descripcion": "Escultura artesanal hecha en cerámica y pintada a mano, representando a una madre amazónica en posición de ofrenda mientras carga a su bebé en la espalda. El diseño combina una figura estilizada de tonos cálidos con vestimentas blancas decoradas con motivos Kené, el arte geométrico tradicional de los pueblos amazónicos.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica9.jpeg",
+          "titulo": "Escultura Cerámica de Madre Amazónica con Bebé",
+          "descripcion": "Cada detalle —el porte sereno de la madre, la textura del cabello, la postura firme y la suavidad de los trazos— transmite fuerza, maternidad y conexión espiritual. La base circular aporta estabilidad y realce visual, convirtiendo la pieza en un elemento decorativo destacado.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica11.jpeg",
+          "titulo": "Escultura Cerámica de Madre Amazónica con Bebé",
+          "descripcion": "Escultura artesanal elaborada en cerámica y pintada a mano, que representa a una madre amazónica en posición de ofrenda mientras lleva a su bebé cargado en la espalda. La figura muestra un estilo estilizado y elegante, con líneas suaves que resaltan la belleza, fortaleza y ternura de la maternidad indígena.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+
+        {
+          "imagen": "/images/artesanias/ceramica13.jpeg",
+          "titulo": "Cerámicas Shipibo-Konibo Pintadas a Mano",
+          "descripcion": "Colección de cerámicas tradicionales elaboradas por artesanas Shipibo-Konibo, una de las culturas amazónicas más reconocidas por su arte ancestral. Cada pieza está hecha y pintada completamente a mano, utilizando arcilla natural y pigmentos tradicionales.",
+          "categoria": "Cerámica",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica14.jpeg",
+          "titulo": "Cerámicas Tradicionales Shipibo-Konibo – Vasijas, Platos y Cuencos con Kené",
+          "descripcion": "EColección de cerámicas auténticas elaboradas por artesanas Shipibo-Konibo en la Amazonía peruana. Cada pieza es modelada a mano con arcilla natural y decorada con los característicos diseños Kené, símbolos geométricos que representan caminos espirituales, energía, protección y la cosmovisión de este pueblo ancestral.",
+          "categoria": "Cerámica",
+          "disponible": true
+        }
+      ]
     },
     {
       "id": 4,
@@ -49,8 +224,81 @@
         "Arte ancestral",
         "Tallas decorativas"
       ],
+
       "imagen": "/images/artesanias/tallados.jpg",
-      "color": "naranja"
+      "color": "naranja",
+      "galeria": [
+        {
+          "imagen": "/images/artesanias/tallado1.jpeg",
+          "titulo": "Tallado de Jaguar Amazónico",
+          "descripcion": "Escultura artesanal tallada completamente a mano en madera, representando a un jaguar amazónico en posición de caza mientras atrapa a su presa. Esta pieza destaca por su fuerza visual y su detallado trabajo en texturas: desde el relieve de las manchas del jaguar hasta la postura felina lista para el ataque.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado2.jpeg",
+          "titulo": "Tallado de Sirena Amazónica con Delfín",
+          "descripcion": "Escultura artesanal tallada a mano en madera amazónica, representando a una sirena —una figura mítica profundamente ligada a los ríos del Amazonas— sosteniendo delicadamente un delfín. Esta pieza combina elegancia, misticismo y tradición, capturando la esencia de las leyendas acuáticas de la selva peruana.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado3.jpeg",
+          "titulo": "Cuencos Amazónicos Tallados en Madera",
+          "descripcion": "Colección de cuencos amazónicos tallados a mano en madera, elaborados por artesanos de la selva peruana. Cada pieza presenta un acabado natural y cálido, resaltando la veta de la madera y la artesanía tradicional del tallado. Los bordes están decorados con patrones geométricos inspirados en el arte amazónico, lo que aporta identidad cultural y valor estético.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado5.jpeg",
+          "titulo": "Escultura de Sirena Amazónica con Delfines",
+          "descripcion": "Escultura artesanal tallada completamente a mano en fina madera amazónica. La pieza representa a una sirena amazónica, figura mítica de los ríos y lagunas de la selva, acompañada por dos delfines que se integran en una composición fluida y armoniosa.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado6.jpeg",
+          "titulo": "Sirena Amazónica Tallada",
+          "descripcion": "Escultura artesanal que representa a una sirena amazónica en posición elegante, tallada completamente a mano en madera nativa. La figura muestra un estilo clásico de la artesanía del oriente peruano, con detalles finos en el cabello, torso y la cola de pez. La sirena sostiene una concha sobre el vientre, agregando simbolismo asociado al agua, la feminidad y la naturaleza.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado7.jpeg",
+          "titulo": "Sirena Amazónica con Pez",
+          "descripcion": "Imponente escultura de una sirena amazónica tallada completamente a mano en madera sólida. La pieza destaca por su postura elegante y curva natural del cuerpo, acompañada de un pez que la sirena sostiene con delicadeza. Los detalles de las escamas, cabello, rostro y anatómicos están realizados con gran precisión, mostrando la destreza del artesano.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado8.jpeg",
+          "titulo": "Sirena del Río: Guardiana de la Serpiente",
+          "descripcion": "Imponente escultura tallada a mano en madera amazónica, representando a una sirena en postura elegante y serena, símbolo ancestral de los ríos profundos. La figura muestra una sirena de finos rasgos sosteniendo una suave curvatura en su torso mientras una serpiente se enrosca alrededor de ella, elemento tradicional que simboliza sabiduría, energía espiritual y conexión con la selva viva.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado9.jpeg",
+          "titulo": "Mujer Amazónica Portadora de Cerámica",
+          "descripcion": "Escultura artesanal tallada a mano en madera amazónica, representando a una mujer indígena en plena labor cotidiana. La figura sostiene un cántaro sobre la cabeza —símbolo de trabajo, fortaleza y conexión con el agua— mientras lleva una pequeña vasija en la mano, elementos característicos de la vida tradicional en las comunidades nativas.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/tallado10.jpeg",
+          "titulo": "Tallado Amazónico “Mujeres del Río”",
+          "descripcion": "Este conjunto de tres esculturas talladas a mano representa a mujeres amazónicas en escenas tradicionales de la vida ribereña. Cada figura sostiene elementos propios de la cultura fluvial —como remos, cuencos y vasijas— simbolizando trabajo, abundancia y conexión con el agua.",
+          "categoria": "Tallados",
+          "disponible": true
+        },
+        {
+          "imagen": "/images/artesanias/ceramica12.jpeg",
+          "titulo": "Escultura Amazónica de Hombre Cargando Paiche",
+          "descripcion": "Esta pieza es ideal para quienes aprecian el arte amazónico auténtico, la iconografía regional y las esculturas con significado cultural. Perfecta para decoración en salas, oficinas, estudios o colecciones privadas.",
+          "categoria": "Tallados",
+          "disponible": true
+        }
+      ]
     }
   ]
 }

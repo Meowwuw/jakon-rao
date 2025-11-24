@@ -7,9 +7,12 @@ const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative overflow-hidden" style={{ backgroundColor: '#111827' }}>
-      <ShibiboPattern 
-        variant="kene2" 
+    <footer
+      className="relative overflow-hidden"
+      style={{ backgroundColor: "#111827" }}
+    >
+      <ShibiboPattern
+        variant="kene2"
         color="#FFFFFF"
         opacity={0.03}
         fadeEdges={true}
@@ -18,9 +21,11 @@ const Footer = () => {
 
       <div className="container mx-auto px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 relative z-10">
         <div className="py-12 md:py-16 lg:py-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
-          
           <div className="lg:col-span-1">
-            <Link href="/" className="inline-flex items-center gap-3 mb-6 group">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-3 mb-6 group"
+            >
               <div className="w-12 h-12 bg-gradient-principal rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                 <Image
                   src="/images/logo.svg"
@@ -29,21 +34,19 @@ const Footer = () => {
                   height={28}
                 />
               </div>
-              <span className="text-2xl font-bold text-white">
-                Jakon Rao
-              </span>
+              <span className="text-2xl font-bold text-white">Jakon Rao</span>
             </Link>
-            
+
             <p className="text-gray-400 leading-relaxed mb-6">
-              Centro de sanación ancestral en el corazón de la Amazonía peruana. 
-              Medicina tradicional con Ayahuasca y plantas sagradas para la 
+              Centro de sanación ancestral en el corazón de la Amazonía peruana.
+              Medicina tradicional con Ayahuasca y plantas sagradas para la
               transformación y sanación integral.
             </p>
 
             {/* Redes sociales */}
             <div className="flex items-center gap-3">
               <a
-                href="https://instagram.com/jakonrao"
+                href="https://www.instagram.com/jakonraoamazonia/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/5 hover:bg-gradient-principal rounded-lg flex items-center justify-center transition-all duration-300 group"
@@ -59,7 +62,7 @@ const Footer = () => {
               </a>
 
               <a
-                href="https://facebook.com/jakonrao"
+                href="https://www.facebook.com/profile.php?id=61584082828669"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/5 hover:bg-gradient-principal rounded-lg flex items-center justify-center transition-all duration-300 group"
@@ -71,6 +74,22 @@ const Footer = () => {
                   viewBox="0 0 24 24"
                 >
                   <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
+              </a>
+
+              <a
+                href="https://www.tiktok.com/@jakon.rao.amazonia?lang=es"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/5 hover:bg-gradient-principal rounded-lg flex items-center justify-center transition-all duration-300 group"
+                aria-label="TikTok"
+              >
+                <svg
+                  className="w-5 h-5 text-gray-400 group-hover:text-white transition-colors"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path d="M12.944 2.003c1.026 1.113 2.374 1.842 3.92 1.983v3.203c-.67.063-1.342-.02-1.988-.24v6.644c0 3.08-2.497 5.58-5.576 5.58A5.582 5.582 0 0 1 3.72 13.59c0-3.078 2.497-5.576 5.576-5.576.45 0 .885.055 1.306.158v3.285a2.359 2.359 0 0 0-1.306-.4 2.39 2.39 0 1 0 2.39 2.39V2h1.258Z" />
                 </svg>
               </a>
 
@@ -208,7 +227,7 @@ const Footer = () => {
                     d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                   />
                 </svg>
-                <a href="mailto:contacto@jakonrao.com">contacto@jakonrao.com</a>
+                <a href="mailto:jakonrao@gmail.com">jakonrao@gmail.com</a>
               </li>
             </ul>
           </div>
@@ -219,7 +238,8 @@ const Footer = () => {
               Mantente Conectado
             </h3>
             <p className="text-gray-400 text-sm mb-4 leading-relaxed">
-              Recibe noticias sobre ceremonias especiales, talleres y eventos de sanación.
+              Recibe noticias sobre ceremonias especiales, talleres y eventos de
+              sanación.
             </p>
             <form className="space-y-3">
               <input
@@ -227,10 +247,7 @@ const Footer = () => {
                 placeholder="Tu email"
                 className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-verdeVivo transition-colors"
               />
-              <button
-                type="submit"
-                className="w-full btn-gradient-principal"
-              >
+              <button type="submit" className="w-full btn-gradient-principal">
                 <span>Suscribirse</span>
               </button>
             </form>

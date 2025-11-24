@@ -7,7 +7,7 @@
       "tipo": "Maestra",
       "especialidad": "Ceremonia de Ayahuasca",
       "descripcion": "Maestra tradicional del pueblo Shipibo-Konibo",
-      "imagen": "/images/maestros/clemencia.jpg"
+      "imagen": "/images/maestros/clemenciaa.jpg"
     },
     {
       "id": 2,
@@ -16,7 +16,7 @@
       "tipo": "Maestro",
       "especialidad": "Ikaros y sanación",
       "descripcion": "Maestro con amplia experiencia en medicina ancestral",
-      "imagen": "/images/maestros/nestor.jpg"
+      "imagen": "/images/maestros/nestorr.jpg"
     },
     {
       "id": 3,
@@ -25,7 +25,7 @@
       "tipo": "Maestra",
       "especialidad": "Baños de florecimiento",
       "descripcion": "Maestra especializada en plantas medicinales",
-      "imagen": "/images/maestros/clemencia.jpg"
+      "imagen": "/images/maestros/teresa.jpeg"
     },
     {
       "id": 4,
@@ -34,16 +34,16 @@
       "tipo": "Maestra",
       "especialidad": "Dietas tradicionales",
       "descripcion": "Maestra guía en procesos de dieta sagrada",
-      "imagen": "/images/maestros/clemencia.jpg"
+      "imagen": "/images/maestros/dianiri.jpeg"
     },
     {
       "id": 5,
-      "nombre": "Eleazar Davila Inuma Mahuas",
+      "nombre": "Eliazar Davila Inuma Mahuas",
       "nombreTradicional": "Inin Metsa",
       "tipo": "Maestro",
       "especialidad": "Ceremonias y curación",
       "descripcion": "Maestro curandero con conocimiento profundo de la tradición",
-      "imagen": "/images/maestros/nestor.jpg"
+      "imagen": "/images/maestros/eliazar.jpeg"
     }
   ]
 }

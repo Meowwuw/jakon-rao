@@ -23,6 +23,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="es">
+      <head>
+        <meta charSet="UTF-8" />
+      </head>
+
       <body className={`${lato.variable} font-sans antialiased`}>
         <Navbar />
         <main className="min-h-screen">

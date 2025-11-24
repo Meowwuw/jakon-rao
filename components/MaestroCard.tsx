@@ -32,10 +32,10 @@ const MaestroCard = ({
       <div className="relative bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500 h-full flex flex-col">
         <div className="relative h-80 w-full overflow-hidden">
           <Image
-            src={imagen}
+            src={imagen} 
             alt={nombre}
             fill
-            className="object-cover object-center group-hover:scale-110 transition-transform duration-500"
+            className="object-cover object-top group-hover:scale-110 transition-transform duration-500"
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
           />
           

@@ -15,7 +15,7 @@
         "Alojamiento",
         "Alimentación especial"
       ],
-      "plantas": ["Ayahuasca", "Chacuruna", "Pión Colorado"],
+      "plantas": ["Ayahuasca", "Chacuruna", "Piñón Colorado"],
       "imagen": "/images/tratamientos/diabetes.jpg"
     },
     {
@@ -52,7 +52,7 @@
         "Alimentación especial",
         "Seguimiento personalizado"
       ],
-      "plantas": ["Ayahuasca", "Ayahuma", "Pión Colorado", "Renaco"],
+      "plantas": ["Ayahuasca", "Ayahuma", "Piñón Colorado", "Renaco"],
       "imagen": "/images/tratamientos/cancer.jpg",
       "nota": "Duración según consulta personalizada, puede extenderse hasta 3 meses"
     },
@@ -89,7 +89,7 @@
         "Alojamiento",
         "Alimentación especial"
       ],
-      "plantas": ["Ayahuasca", "Pión Colorado"],
+      "plantas": ["Ayahuasca", "Piñón Colorado"],
       "imagen": "/images/tratamientos/colicos.jpg"
     },
     {
@@ -126,7 +126,7 @@
         "Alojamiento",
         "Alimentación especial"
       ],
-      "plantas": ["Ayahuasca", "Ajos Quiro", "Pión Colorado"],
+      "plantas": ["Ayahuasca", "Ajos Quiro", "Piñón Colorado"],
       "imagen": "/images/tratamientos/prostata.jpg"
     }
   ],

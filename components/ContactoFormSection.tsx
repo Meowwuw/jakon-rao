@@ -37,7 +37,7 @@ const ContactoFormSection = () => {
         fadeEdges={true}
         fadeDirection="both"
       />
-      
+
       <div className="container mx-auto px-6 sm:px-8 md:px-12 lg:px-16 xl:px-20 relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 max-w-7xl mx-auto">
           <motion.div
@@ -131,12 +131,15 @@ const ContactoFormSection = () => {
                     className="w-full px-4 py-3 border-2 border-gray-200 rounded-xl focus:outline-none focus:border-verdeVivo transition-colors"
                   >
                     <option value="">Selecciona un tratamiento</option>
+                    <option value="kambo">Diabetes</option>
+                    <option value="kambo">Cálculo de vesícula</option>
+                    <option value="kambo">Cáncer</option>
+                    <option value="kambo">VIH</option>
+                    <option value="kambo">Cólicos</option>
+                    <option value="kambo">TBC</option>
+                    <option value="kambo">Próstata</option>
                     <option value="ayahuasca">Ceremonias de Ayahuasca</option>
-                    <option value="kambo">Medicina Kambo</option>
-                    <option value="rapé">Rapé Medicinal</option>
-                    <option value="sananga">Sananga</option>
                     <option value="banos">Baños de Florecimiento</option>
-                    <option value="dieta">Dieta con Plantas Maestras</option>
                   </select>
                 </div>
 
@@ -232,7 +235,7 @@ const ContactoFormSection = () => {
                     href="tel:+51 948 337 458"
                     className="text-foreground/80 hover:text-verdeVivo transition-colors block mb-1"
                   >
-                   +51 948 337 458
+                    +51 948 337 458
                   </a>
                   <p className="text-sm text-verdeVivo font-semibold">
                     Disponible 24/7 por WhatsApp
@@ -261,10 +264,10 @@ const ContactoFormSection = () => {
                 <div>
                   <h4 className="text-xl font-bold text-tierra mb-2">Email</h4>
                   <a
-                    href="mailto:contacto@jakonrao.com"
+                    href="mailto:jakonrao@gmail.com"
                     className="text-foreground/80 hover:text-verdeVivo transition-colors block mb-1"
                   >
-                    contacto@jakonrao.com
+                    jakonrao@gmail.com
                   </a>
                   <p className="text-sm text-dorado font-semibold">
                     Respuesta en 24 horas
@@ -327,7 +330,7 @@ const ContactoFormSection = () => {
 
             <div className="bg-white rounded-3xl overflow-hidden shadow-lg">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8176!2d-74.5524!3d-8.3791!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zOMKwMjInNDQuOCJTIDc0wrAzMycwOC42Ilc!5e0!3m2!1ses!2spe!4v1234567890"
+                src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3948.4310027902093!2d-74.65635992498997!3d-8.259824991773952!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zOMKwMTUnMzUuNCJTIDc0wrAzOScxMy42Ilc!5e0!3m2!1ses!2spe!4v1764013640154!5m2!1ses!2spe"
                 width="100%"
                 height="300"
                 style={{ border: 0 }}
