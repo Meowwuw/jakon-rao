@@ -1,4 +1,4 @@
-export const WHATSAPP_NUMBER = "51948337458";
+export const WHATSAPP_NUMBER = "51951177917";
 
 export const getWhatsAppLink = (customMessage?: string) => {
   const defaultMessage = 

@@ -130,7 +130,7 @@ const GaleriaModal = ({
         `Me gustaría recibir más información sobre precio, disponibilidad y envío.\n\n` +
         `Gracias`
     );
-    window.open(`https://wa.me/51948337458?text=${mensaje}`, "_blank");
+    window.open(`https://wa.me/51951177917?text=${mensaje}`, "_blank");
   };
 
   return (
